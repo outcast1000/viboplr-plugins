@@ -376,6 +376,22 @@
         "assistant-tools"
       ],
       "icon": "M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"
+    },
+    {
+      "id": "live-radio",
+      "name": "Live Radio",
+      "author": "Vibo",
+      "description": "Internet radio: stations from the Radio Browser directory, your favorites, and the songs you heard",
+      "version": "0.1.0",
+      "minAppVersion": "1.0.128",
+      "stability": "experimental",
+      "updateUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/update.json",
+      "installUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/live-radio.zip",
+      "provides": [
+        "catalog-search",
+        "home-shelves"
+      ],
+      "icon": "M4.9 19.1a10 10 0 0 1 0-14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M19.1 4.9a10 10 0 0 1 0 14.2M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"
     }
   ]
 }
