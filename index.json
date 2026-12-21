@@ -382,7 +382,7 @@
       "name": "Live Radio",
       "author": "Vibo",
       "description": "Internet radio: stations from the Radio Browser directory, your favorites, and the songs you heard",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "minAppVersion": "1.0.128",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/update.json",
