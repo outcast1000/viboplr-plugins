@@ -6,7 +6,7 @@
       "name": "Genius",
       "author": "Viboplr",
       "description": "Song explanations, artist descriptions, album reviews, and lyrics from Genius",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "minAppVersion": "1.0.85",
       "updateUrl": "https://github.com/outcast1000/viboplr-genius/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-genius/releases/latest/download/genius.zip",
