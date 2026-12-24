@@ -301,7 +301,7 @@
       "name": "Viboplr Community",
       "author": "Viboplr",
       "description": "A Community tab on every song, album and artist page: its likes and comments, and the cue sheets and synced lyrics other listeners shared, to import. Publish your own cue sheets, synced lyrics and saved playlists, and send your plays, likes and waveforms if you choose. Browsing is on community.viboplr.com. Sign in with GitHub to share, like or comment; importing needs no account.",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-community-plugin/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-community-plugin/releases/latest/download/community.zip",
@@ -382,14 +382,15 @@
       "name": "Live Radio",
       "author": "Vibo",
       "description": "Internet radio: stations from the Radio Browser directory, your favorites, and the songs you heard",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "minAppVersion": "1.0.128",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/live-radio.zip",
       "provides": [
         "catalog-search",
-        "home-shelves"
+        "home-shelves",
+        "assistant-tools"
       ],
       "icon": "M4.9 19.1a10 10 0 0 1 0-14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M19.1 4.9a10 10 0 0 1 0 14.2M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"
     }
