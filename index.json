@@ -31,7 +31,7 @@
       "name": "yt-dlp",
       "author": "Viboplr",
       "description": "Play & download audio and video from YouTube, SoundCloud, Bandcamp and 1000+ sites via yt-dlp",
-      "version": "1.32.0",
+      "version": "1.33.0",
       "minAppVersion": "1.0.85",
       "updateUrl": "https://github.com/outcast1000/viboplr-ytdlp/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-ytdlp/releases/latest/download/ytdlp.zip",
@@ -195,7 +195,7 @@
       "name": "Live Radio",
       "author": "Vibo",
       "description": "Internet radio: stations from the Radio Browser directory, your favorites, and the songs you heard",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "minAppVersion": "1.0.128",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-live-radio/releases/latest/download/update.json",
@@ -256,7 +256,7 @@
       "name": "Soulseek",
       "author": "Viboplr",
       "description": "Search and download from the Soulseek network via a slskd daemon: ranked results, whole-album grabs, live transfer progress, and finished files that play and reach your library.",
-      "version": "0.34.0",
+      "version": "0.34.1",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-slskd/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-slskd/releases/latest/download/slskd.zip",
@@ -379,7 +379,7 @@
       "name": "Wikimedia Commons",
       "author": "Viboplr",
       "description": "Freely licensed photos of your artists from Wikimedia Commons: a Photos tab on artist pages, each picture credited to its photographer with its licence. AI assistants can search Commons too, so Now Playing cue sheets use real photos.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "stability": "experimental",
       "updateUrl": "https://github.com/outcast1000/viboplr-commons/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-commons/releases/latest/download/commons.zip",
@@ -387,7 +387,8 @@
       "provides": [
         "assistant-tools",
         "context-images",
-        "info:artist_photos"
+        "info:artist_photos",
+        "info:album_wiki"
       ]
     }
   ]
