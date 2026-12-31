@@ -229,6 +229,7 @@
       "minAppVersion": "1.0.110",
       "updateUrl": "https://github.com/outcast1000/viboplr-metabrainz/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-metabrainz/releases/latest/download/metabrainz.zip",
+      "stability": "experimental",
       "provides": [
         "info:similar_tracks",
         "info:track_tags"
