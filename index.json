@@ -88,6 +88,21 @@
       ]
     },
     {
+      "id": "deezer",
+      "name": "Deezer",
+      "author": "Vibo",
+      "description": "An artist's top songs from Deezer, up to 100 of them, each with Deezer's popularity score, and similar music from Deezer's artist radio when your queue runs out. No account needed.",
+      "version": "0.1.0",
+      "minAppVersion": "1.0.110",
+      "updateUrl": "https://github.com/outcast1000/viboplr-deezer/releases/latest/download/update.json",
+      "installUrl": "https://github.com/outcast1000/viboplr-deezer/releases/latest/download/deezer.zip",
+      "provides": [
+        "info:artist_top_tracks"
+      ],
+      "icon": "M4 20v-4M8 20V10M12 20v-7M16 20V5M20 20v-9",
+      "stability": "experimental"
+    },
+    {
       "id": "duckduckgo",
       "name": "DuckDuckGo",
       "author": "Viboplr",
