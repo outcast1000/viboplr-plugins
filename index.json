@@ -236,6 +236,22 @@
       ]
     },
     {
+      "id": "metabrainz",
+      "name": "MetaBrainz",
+      "author": "Viboplr",
+      "description": "Similar songs and community tags from ListenBrainz and MusicBrainz, the open music databases. Adds a Similar Tracks tab to song pages, suggests tags in every tag editor, helps radio for songs you don't own, and can pick what plays next when the queue runs out. No account needed.",
+      "version": "0.1.0",
+      "minAppVersion": "1.0.110",
+      "updateUrl": "https://github.com/outcast1000/viboplr-metabrainz/releases/latest/download/update.json",
+      "installUrl": "https://github.com/outcast1000/viboplr-metabrainz/releases/latest/download/metabrainz.zip",
+      "stability": "experimental",
+      "provides": [
+        "info:similar_tracks",
+        "info:track_tags"
+      ],
+      "icon": "M11 2 3 6.5v11L11 22zM13 2l8 4.5v11L13 22z"
+    },
+    {
       "id": "qbittorrent",
       "name": "qBittorrent",
       "author": "Viboplr",
