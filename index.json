@@ -31,7 +31,7 @@
       "name": "yt-dlp",
       "author": "Viboplr",
       "description": "Play & download audio and video from YouTube, SoundCloud, Bandcamp and 1000+ sites via yt-dlp",
-      "version": "1.33.1",
+      "version": "1.34.0",
       "minAppVersion": "1.0.85",
       "updateUrl": "https://github.com/outcast1000/viboplr-ytdlp/releases/latest/download/update.json",
       "installUrl": "https://github.com/outcast1000/viboplr-ytdlp/releases/latest/download/ytdlp.zip",
